@@ -1,0 +1,4 @@
+#!/bin/sh
+python .claude/skills/sirket-bilgisi-temizle/scripts/tara.py --message "$1" && exit 0
+echo "Commit engellendi: commit mesajını düzelt." >&2
+exit 1

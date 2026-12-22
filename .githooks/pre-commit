@@ -1,0 +1,4 @@
+#!/bin/sh
+python .claude/skills/sirket-bilgisi-temizle/scripts/tara.py && exit 0
+echo "Commit engellendi. Claude Code'da /sirket-bilgisi-temizle çalıştır." >&2
+exit 1

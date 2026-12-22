@@ -1,0 +1,4 @@
+sirket-terimleri*
+*.local.*
+.env*
+__pycache__/
